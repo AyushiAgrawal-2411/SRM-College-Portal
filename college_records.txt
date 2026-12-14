@@ -1,0 +1,8 @@
+Student|Btech-CSE-IT|Ayushi Agrawal|2025
+Journal|AI in Healthcare|Dr. Rahul Sharma|2025
+Conference|International Tech Conference|Prof. Priya Verma|2024
+Patent|Smart Irrigation System|Amit Kumar|2025
+Consultancy|Industrial Automation Project|Dr. Neha Singh|2024
+Award|Best Researcher Award|Dr. Rahul Sharma|2025
+Achievement|Hackathon Winner|Team Innovators|2025
+Faculty|Computer Science Department|Dr. Anjali Gupta|2025

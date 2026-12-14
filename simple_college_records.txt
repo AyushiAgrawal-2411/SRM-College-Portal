@@ -1,0 +1,108 @@
+Journal|AI in Healthcare|Dr. Rahul Sharma|2025
+Conference|International Tech Conference|Priya Verma|2024
+Patent|Smart Irrigation System|Amit Kumar|2026
+Consultancy|Smart City Project|Dr. Neha Singh|2025
+Award|Best Researcher Award|Dr. Rahul Sharma|2024
+Achievement|National Hackathon Winner|Priya Verma|2026
+Faculty|Machine Learning Research|Dr. Neha Singh|2025
+Faculty|Research Grant Sanctioned by DST|Dr. Kayalvizhi R|2024
+Award|Young Innovator Award|Dr. Nirmala K|2015
+Journal|Blockchain Based Secure Data Sharing|Dr. Kayalvizhi R|2017
+Achievement|Mentored Winning Team at Smart India Hackathon|Dr. Binu Jerline Harrini S|2016
+Achievement|Top Reviewer Recognition in IEEE Journals|Dr. Ramesh Kumar|2019
+Patent|Wearable Device for Health Monitoring|Dr. Kanmani|2024
+Consultancy|Embedded System Design for a Manufacturing Unit|Dr. Kayalvizhi R|2021
+Patent|Wearable Device for Health Monitoring|Dr. G. Geetha|2020
+Achievement|Top Reviewer Recognition in IEEE Journals|Mahendran M|2025
+Patent|Smart Irrigation Control System|Dr. G. Geetha|2017
+Conference|5G Network Slicing and Optimization|Dr. Meena Iyer|2015
+Achievement|Invited Keynote Speaker at International Conference|Mahendran M|2023
+Conference|IoT Based Smart Campus Monitoring|Dr. Kayalvizhi R|2025
+Conference|Cyber Security Threat Detection using AI|Dr. G. Geetha|2023
+Achievement|Top Reviewer Recognition in IEEE Journals|Prof. Anitha S|2016
+Faculty|Research Grant Sanctioned by DST|Dr. Sahadeb Kuila|2018
+Faculty|Guest Lecture on Cyber Security|Prof. Lakshmi Narayanan|2018
+Conference|IoT Based Smart Campus Monitoring|Prof. Rajesh Menon|2017
+Consultancy|Network Security Audit for Local Industry|Prof. Anitha S|2018
+Consultancy|Wi-Fi Infrastructure Design for a Hospital|Prof. Rajesh Menon|2016
+Journal|Energy Efficient Routing in Wireless Sensor Networks|Prof. Lakshmi Narayanan|2018
+Patent|Wearable Device for Health Monitoring|Dr. Kanmani|2022
+Faculty|Faculty Development Program on AI|Dr. Kanmani|2020
+Consultancy|Wi-Fi Infrastructure Design for a Hospital|Dr. Nirmala K|2026
+Achievement|Top Reviewer Recognition in IEEE Journals|Dr. G. Geetha|2022
+Achievement|Top Reviewer Recognition in IEEE Journals|Dr. Kayalvizhi R|2015
+Achievement|Mentored Winning Team at Smart India Hackathon|Prof. Anitha S|2025
+Award|Young Innovator Award|Dr. Kanmani|2017
+Faculty|Research Grant Sanctioned by DST|Dr. Sahadeb Kuila|2021
+Achievement|Invited Keynote Speaker at International Conference|Mahendran M|2018
+Achievement|Top Reviewer Recognition in IEEE Journals|Dr. Binu Jerline Harrini S|2026
+Award|Best Researcher Award|Mahendran M|2025
+Achievement|Invited Keynote Speaker at International Conference|Dr. G. Geetha|2024
+Consultancy|Embedded System Design for a Manufacturing Unit|Prof. Anitha S|2017
+Achievement|Invited Keynote Speaker at International Conference|Mahendran M|2016
+Patent|Wearable Device for Health Monitoring|Dr. Suresh Babu|2026
+Conference|5G Network Slicing and Optimization|Dr. Meena Iyer|2020
+Faculty|Research Grant Sanctioned by DST|Mahendran M|2015
+Journal|Energy Efficient Routing in Wireless Sensor Networks|Prof. Anitha S|2018
+Faculty|Research Grant Sanctioned by DST|Dr. Sahadeb Kuila|2022
+Faculty|Faculty Development Program on AI|Prof. Rajesh Menon|2017
+Journal|Blockchain Based Secure Data Sharing|Dr. Ramesh Kumar|2026
+Award|Young Innovator Award|Dr. Ramesh Kumar|2018
+Award|Best Teacher Award|Dr. Kayalvizhi R|2016
+Faculty|Guest Lecture on Cyber Security|Dr. Suresh Babu|2016
+Patent|Smart Irrigation Control System|Prof. Lakshmi Narayanan|2017
+Achievement|Top Reviewer Recognition in IEEE Journals|Dr. Farhana Begum|2024
+Consultancy|Wi-Fi Infrastructure Design for a Hospital|Prof. Lakshmi Narayanan|2025
+Faculty|Faculty Development Program on AI|Prof. Rajesh Menon|2019
+Achievement|Mentored Winning Team at Smart India Hackathon|Dr. Binu Jerline Harrini S|2016
+Consultancy|Embedded System Design for a Manufacturing Unit|Prof. Lakshmi Narayanan|2022
+Consultancy|Network Security Audit for Local Industry|Prof. Anitha S|2020
+Consultancy|Network Security Audit for Local Industry|Dr. G. Geetha|2025
+Conference|IoT Based Smart Campus Monitoring|Mahendran M|2016
+Consultancy|Network Security Audit for Local Industry|Dr. Binu Jerline Harrini S|2015
+Consultancy|Wi-Fi Infrastructure Design for a Hospital|Prof. Anitha S|2023
+Journal|Deep Learning for Medical Image Analysis|Dr. Farhana Begum|2026
+Achievement|Mentored Winning Team at Smart India Hackathon|Dr. Binu Jerline Harrini S|2023
+Journal|Deep Learning for Medical Image Analysis|Dr. Binu Jerline Harrini S|2023
+Journal|Blockchain Based Secure Data Sharing|Dr. Suresh Babu|2017
+Patent|Smart Irrigation Control System|Mahendran M|2022
+Patent|Face Recognition Based Attendance System|Dr. Kanmani|2022
+Patent|Smart Irrigation Control System|Dr. G. Geetha|2024
+Faculty|Research Grant Sanctioned by DST|Dr. Ramesh Kumar|2024
+Patent|Smart Irrigation Control System|Dr. Kanmani|2020
+Patent|Face Recognition Based Attendance System|Dr. Meena Iyer|2015
+Patent|Wearable Device for Health Monitoring|Dr. G. Geetha|2015
+Consultancy|Network Security Audit for Local Industry|Dr. Farhana Begum|2015
+Journal|Deep Learning for Medical Image Analysis|Dr. Nirmala K|2025
+Faculty|Faculty Development Program on AI|Dr. Farhana Begum|2017
+Conference|IoT Based Smart Campus Monitoring|Prof. Lakshmi Narayanan|2021
+Journal|Deep Learning for Medical Image Analysis|Dr. Suresh Babu|2021
+Faculty|Research Grant Sanctioned by DST|Dr. Sahadeb Kuila|2024
+Conference|5G Network Slicing and Optimization|Dr. Binu Jerline Harrini S|2018
+Consultancy|Wi-Fi Infrastructure Design for a Hospital|Dr. Binu Jerline Harrini S|2024
+Consultancy|Embedded System Design for a Manufacturing Unit|Dr. Ramesh Kumar|2019
+Conference|Cyber Security Threat Detection using AI|Dr. Meena Iyer|2017
+Faculty|Research Grant Sanctioned by DST|Prof. Anitha S|2023
+Patent|Face Recognition Based Attendance System|Prof. Lakshmi Narayanan|2020
+Conference|IoT Based Smart Campus Monitoring|Prof. Anitha S|2015
+Journal|Blockchain Based Secure Data Sharing|Dr. Kayalvizhi R|2017
+Faculty|Research Grant Sanctioned by DST|Dr. Kanmani|2023
+Conference|5G Network Slicing and Optimization|Dr. Kayalvizhi R|2026
+Consultancy|Embedded System Design for a Manufacturing Unit|Mahendran M|2017
+Patent|Face Recognition Based Attendance System|Dr. Farhana Begum|2026
+Journal|Energy Efficient Routing in Wireless Sensor Networks|Dr. Meena Iyer|2023
+Consultancy|Wi-Fi Infrastructure Design for a Hospital|Dr. Kayalvizhi R|2015
+Conference|Cyber Security Threat Detection using AI|Dr. Binu Jerline Harrini S|2017
+Conference|IoT Based Smart Campus Monitoring|Dr. G. Geetha|2020
+Consultancy|Network Security Audit for Local Industry|Dr. G. Geetha|2025
+Conference|Cyber Security Threat Detection using AI|Dr. Nirmala K|2024
+Conference|IoT Based Smart Campus Monitoring|Dr. Farhana Begum|2018
+Conference|IoT Based Smart Campus Monitoring|Prof. Lakshmi Narayanan|2019
+Achievement|Invited Keynote Speaker at International Conference|Dr. Kanmani|2016
+Faculty|Guest Lecture on Cyber Security|Dr. Suresh Babu|2021
+Faculty|Research Grant Sanctioned by DST|Dr. Binu Jerline Harrini S|2026
+Faculty|Research Grant Sanctioned by DST|Prof. Lakshmi Narayanan|2022
+Conference|Cyber Security Threat Detection using AI|Dr. G. Geetha|2021
+Faculty|Research Grant Sanctioned by DST|Mahendran M|2015
+Journal|Deep Learning for Medical Image Analysis|Dr. Kayalvizhi R|2022
+Consultancy|Embedded System Design for a Manufacturing Unit|Dr. Kanmani|2021
