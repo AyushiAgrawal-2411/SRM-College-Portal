@@ -22,3 +22,21 @@ A Java Swing-based college portal developed as an academic project.
 
 ## Developed As
 Academic project – SRM Institute of Science and Technology.
+
+
+## Screenshots
+
+### Home Page
+![Home Page](homepage.png)
+
+### Research Hub
+![Research Hub](research.png)
+
+### Courses Section
+![Courses Section](courses.png)
+
+### Faculty Section
+![Faculty Section](faculty.png)
+
+### Enquiry Section
+![Enquiry Section](enquiry.png)
